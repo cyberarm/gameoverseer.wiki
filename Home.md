@@ -1,8 +1,8 @@
 # GameOverseer
 Pages:
 
-* [channels](https://wiki.github.com/cyberarm/gameoverseer/channels)
+* [Channels](https://wiki.github.com/cyberarm/gameoverseer/channels)
 
-* [events](https://wiki.github.com/cyberarm/gameoverseer/events)
+* [Events](https://wiki.github.com/cyberarm/gameoverseer/events)
 
-* [events](https://wiki.github.com/cyberarm/gameoverseer/services)
+* [Services](https://wiki.github.com/cyberarm/gameoverseer/services)
