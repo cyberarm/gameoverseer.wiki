@@ -1,9 +1,4 @@
-Anyone service can subscribe to a channel.
-
-Internal channels:
-* chat (sending and receiving messages)
-* world (Request world data)
-* identity (authentication)
+Any one service can subscribe to a channel.
 
 A service can subscribe to a channel like so:
 ``` Ruby
